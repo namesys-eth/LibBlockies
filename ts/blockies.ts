@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: WTFPL.ETH
 //
-// TypeScript port of `src/LibBlockies.sol`: same xorshift128 algorithm and 8x8 half+mirror markup
-// (cf. bpierre/blo), plus explicit `width`/`height` for browser use. `renderData()` returns the
+// TypeScript port of `src/LibBlockies.sol`: same xorshift128 algorithm and 4x8 + mirror markup
+// (`viewBox="0 0 8 8"`, cf. bpierre/blo), plus explicit `width`/`height` for browser use. `renderData()` returns the
 // canonical palette + 32-cell tone grid the tests cross-check against the Solidity artifacts.
 
 /** One `hsl(H,S%,L%)` color: hue 0..359, saturation 40..99, lightness 0..99. */

@@ -9,7 +9,7 @@ complete, self-contained SVG document. Port of
 [wighawag/blockies-nft](https://github.com/wighawag/blockies-nft) implementing the
 [ethereum/blockies](https://github.com/ethereum/blockies) algorithm; blockies-only (no metadata
 layer). Serialization follows [bpierre/blo](https://github.com/bpierre/blo)'s 8×8 unit-square
-geometry, improved with a half+mirror scheme.
+geometry, rendered as a 4×8 left half mirrored horizontally.
 
 ## 2. Interface
 
@@ -77,4 +77,4 @@ plus `width`/`height` attributes.
 
 ## 7. Non-goals
 
-- Metadata / proquint names, color or pixel customization, an explicit 8th mirrored column.
+- Metadata / proquint names, color or pixel customization, explicit right-half columns (columns 4–7).

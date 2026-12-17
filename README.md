@@ -35,7 +35,7 @@ Shared harness boundary (Solc 0.8.34, `optimizer = true`, `runs = 200`):
 
 | Renderer | Single render | 3 addresses | Bytes | Deps |
 |----------|--------------:|------------:|------:|------|
-| `src/LibBlockies.sol` (8×8 half+mirror) | **28,302** | **81,848** | **575** | zero |
+| `src/LibBlockies.sol` (4×8 + mirror) | **28,302** | **81,848** | **575** | zero |
 | Concat baseline (1000-grid `<use>`) | 65,140 | 186,140 | 1,237 | — |
 | Upstream `wighawag/blockies-nft` | 99,564 | 298,822 | 1,861* | — |
 
@@ -49,7 +49,7 @@ emits a `data:` URI; 1,861 is the decoded SVG document (1,902 raw).
 | Runtime deps | none | none |
 | Build step | none (erasable TS, Node ≥22.18 type-stripping) | none (prebuilt) |
 | API | `svg`, `dataUri`, `renderData` | `blo`, `bloImage`, `bloSvg` |
-| Output | 8×8 half+mirror SVG + `width`/`height` | raster / inline both-halves SVG |
+| Output | 4×8 + mirror SVG (`viewBox="0 0 8 8"`) + `width`/`height` | inline both-halves SVG / data URI |
 
 TS `renderData` matches `bloImage` on tone grid + palette for 1,004 addresses, and the emitted
 SVG is byte-equal to the Solidity artifacts in `test/data/` (modulo `width`/`height`).

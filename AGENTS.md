@@ -7,8 +7,8 @@ Guidance for agents working in this repository.
 `LibBlockies` is a Foundry project: a single-purpose Solidity library that renders deterministic
 Ethereum-address identicons as complete SVG documents, plus a byte-matching TypeScript port
 (Node type-stripping, no build step). Port of
-[wighawag/blockies-nft](https://github.com/wighawag/blockies-nft); compact 8×8 half+mirror
-markup cf. [bpierre/blo](https://github.com/bpierre/blo).
+[wighawag/blockies-nft](https://github.com/wighawag/blockies-nft); compact 4×8 + mirror
+markup (`viewBox="0 0 8 8"`) cf. [bpierre/blo](https://github.com/bpierre/blo).
 
 - `src/LibBlockies.sol` returns a full `<svg>`; no metadata layer.
 - `generate`/`generateFragment` are `internal pure`, inlined, and share `_parts` (palette +
