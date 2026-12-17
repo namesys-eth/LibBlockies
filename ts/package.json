@@ -1,0 +1,13 @@
+{
+  "name": "blockies-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript port of the on-chain Blockies SVG renderer",
+  "scripts": {
+    "test": "node --test *.test.ts"
+  },
+  "devDependencies": {
+    "blo": "2.1.1"
+  }
+}
