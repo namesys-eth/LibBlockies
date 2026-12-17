@@ -5,8 +5,8 @@ pragma solidity ^0.8.30;
  * @title BlockiesReference
  * @notice Reference implementation of wighawag/blockies-nft on-chain Blockies rendering.
  * @dev Vendored verbatim from the pure rendering path of
- *      https://github.com/wighawag/blockies-nft/blob/main/src/Blockies.sol
- *      (installed at lib/blockies-nft). The upstream contract itself is not compilable
+ *      https://github.com/wighawag/blockies-nft/blob/main/src/Blockies.sol.
+ *      The upstream contract itself is not compilable
  *      under Foundry because it depends on hardhat-only `solidity-kit` imports and the
  *      ERC721/ERC4494 stack; only the self-contained identicon renderer is reproduced here
  *      so it can be used as a gas benchmark baseline.

@@ -31,6 +31,24 @@ contract LibBlockiesCrossTest is Test {
         _assertSame(SvgCells.pathCells(harness.render(who)), SvgCells.useCells(harness.renderConcat(who)), "concat");
     }
 
+    /// @dev Edge/known addresses (zero, empty spot group, max, vitalik.eth, Eth2 Deposit,
+    ///      0x…dEaD) must match both baselines cell-for-cell.
+    function test_EdgeAddresses_MatchUpstreamAndConcat() public view {
+        address[6] memory addrs = [
+            address(0),
+            address(1),
+            0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF,
+            0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045,
+            0x00000000219ab540356cBB839Cbe05303d7705Fa,
+            0x000000000000000000000000000000000000dEaD
+        ];
+        for (uint256 i; i < addrs.length; i++) {
+            uint256[64] memory ours = SvgCells.pathCells(harness.render(addrs[i]));
+            _assertSame(ours, SvgCells.referenceCells(harness.renderReference(uint256(uint160(addrs[i])))), "upstream");
+            _assertSame(ours, SvgCells.useCells(harness.renderConcat(addrs[i])), "concat");
+        }
+    }
+
     function testFuzz_GasBeatsBaselines(address who) public view {
         uint256 ours = _measure(0, who);
         uint256 concatGas = _measure(1, who);

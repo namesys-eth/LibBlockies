@@ -1,10 +1,10 @@
-# Spec: Blockies
+# LibBlockies — Specification
 
 Status: implemented · Sources: `src/LibBlockies.sol`, `ts/blockies.ts`
 
 ## 1. Summary
 
-`Blockies` deterministically converts an Ethereum address into an identicon rendered as a
+`LibBlockies` deterministically converts an Ethereum address into an identicon rendered as a
 complete, self-contained SVG document. Port of
 [wighawag/blockies-nft](https://github.com/wighawag/blockies-nft) implementing the
 [ethereum/blockies](https://github.com/ethereum/blockies) algorithm; blockies-only (no metadata

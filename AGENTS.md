@@ -4,7 +4,7 @@ Guidance for agents working in this repository.
 
 ## Project
 
-`Blockies` is a Foundry project: a single-purpose Solidity library that renders deterministic
+`LibBlockies` is a Foundry project: a single-purpose Solidity library that renders deterministic
 Ethereum-address identicons as complete SVG documents, plus a byte-matching TypeScript port
 (Node type-stripping, no build step). Port of
 [wighawag/blockies-nft](https://github.com/wighawag/blockies-nft); compact 8×8 half+mirror

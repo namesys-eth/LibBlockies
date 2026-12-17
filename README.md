@@ -1,4 +1,4 @@
-# Blockies
+# LibBlockies
 
 Deterministic Ethereum-address identicons as compact SVG documents — a gas-optimized Solidity
 library plus a byte-matching TypeScript port. See [`SPECS.md`](SPECS.md) for the algorithm and
